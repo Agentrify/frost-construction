@@ -1,0 +1,1654 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-T10Y8NDNQC"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-T10Y8NDNQC');
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Frost Construction | Premium Building & Extensions</title>
+  <meta name="description" content="Frost Construction – premium extensions, renovations, garage conversions and driveways across Berkshire. Est. 2016.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Bebas+Neue&family=Cormorant+Garamond:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --red: #CC0000;
+      --red-light: #e60000;
+      --red-dark: #a30000;
+      --bg: #ffffff;
+      --bg-alt: #f7f5f2;
+      --bg-warm: #f0ede8;
+      --dark: #1a1a1a;
+      --text: #3a3a3a;
+      --muted: #6b6b6b;
+      --faint: #9a9a9a;
+      --border: #e2dfd9;
+      --border-light: #ece9e4;
+      --card-shadow: 0 2px 24px rgba(0,0,0,0.07);
+      --card-shadow-hover: 0 8px 40px rgba(0,0,0,0.13);
+      --transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    /* ─── SCROLLBAR ─── */
+    ::-webkit-scrollbar { width: 4px; }
+    ::-webkit-scrollbar-track { background: var(--bg-alt); }
+    ::-webkit-scrollbar-thumb { background: var(--red); border-radius: 2px; }
+
+    /* ─── NAV ─── */
+    nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 1000;
+      padding: 1.5rem 2rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      transition: background var(--transition), padding var(--transition), box-shadow var(--transition);
+    }
+
+    nav.scrolled {
+      background: rgba(255,255,255,0.97);
+      padding: 0.9rem 2rem;
+      box-shadow: 0 1px 0 var(--border);
+      backdrop-filter: blur(12px);
+    }
+
+    .nav-logo {
+      display: flex;
+      align-items: center;
+      text-decoration: none;
+    }
+
+    .nav-logo img { height: 38px; width: auto; transition: opacity var(--transition); }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 2.5rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: rgba(255,255,255,0.85);
+      font-size: 0.82rem;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      transition: color var(--transition);
+      position: relative;
+    }
+
+    nav.scrolled .nav-links a { color: var(--muted); }
+
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      bottom: -4px; left: 0; right: 100%;
+      height: 1px;
+      background: var(--red);
+      transition: right var(--transition);
+    }
+
+    .nav-links a:hover { color: white; }
+    nav.scrolled .nav-links a:hover { color: var(--dark); }
+    .nav-links a:hover::after { right: 0; }
+
+    .nav-cta {
+      background: var(--red) !important;
+      color: white !important;
+      padding: 0.55rem 1.4rem;
+      letter-spacing: 0.06em !important;
+      transition: background var(--transition) !important;
+    }
+
+    .nav-cta::after { display: none !important; }
+    .nav-cta:hover { background: var(--red-light) !important; }
+
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+      padding: 4px;
+    }
+
+    .hamburger span {
+      display: block;
+      width: 24px;
+      height: 2px;
+      background: white;
+      transition: all var(--transition);
+    }
+
+    nav.scrolled .hamburger span { background: var(--dark); }
+
+    .hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .hamburger.open span:nth-child(2) { opacity: 0; }
+    .hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+    .mobile-menu {
+      position: fixed;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(255,255,255,0.98);
+      backdrop-filter: blur(20px);
+      z-index: 999;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 2.5rem;
+      transform: translateX(100%);
+      transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .mobile-menu.open { transform: translateX(0); }
+
+    .mobile-menu a {
+      text-decoration: none;
+      color: var(--dark);
+      font-size: 2rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      transition: color var(--transition);
+    }
+
+    .mobile-menu a:hover { color: var(--red); }
+
+    /* ─── HERO ─── */
+    #hero {
+      position: relative;
+      height: 100vh;
+      min-height: 640px;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+    }
+
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      background-size: cover;
+      background-position: center;
+      transform: scale(1.05);
+      transition: transform 8s ease-out;
+    }
+
+    .hero-bg.loaded { transform: scale(1); }
+
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        105deg,
+        rgba(15,15,15,0.78) 0%,
+        rgba(15,15,15,0.45) 55%,
+        rgba(15,15,15,0.15) 100%
+      );
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 2rem;
+      width: 100%;
+    }
+
+    .hero-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(255,255,255,0.3);
+      color: rgba(255,255,255,0.9);
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      padding: 0.4rem 1rem;
+      margin-bottom: 1.5rem;
+      opacity: 0;
+      transform: translateY(20px);
+      animation: fadeUp 0.8s 0.3s forwards;
+    }
+
+    .hero-tag::before {
+      content: '';
+      width: 6px;
+      height: 6px;
+      background: var(--red);
+      border-radius: 50%;
+    }
+
+    .hero-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(3.2rem, 8vw, 6.5rem);
+      font-weight: 300;
+      line-height: 1.08;
+      letter-spacing: 0.01em;
+      color: white;
+      margin-bottom: 1.5rem;
+      opacity: 0;
+      transform: translateY(30px);
+      animation: fadeUp 0.8s 0.5s forwards;
+    }
+
+    .hero-title em {
+      font-style: italic;
+      font-weight: 300;
+      color: rgba(255,255,255,0.85);
+    }
+
+    .hero-sub {
+      font-size: clamp(1rem, 2vw, 1.2rem);
+      color: rgba(255,255,255,0.82);
+      max-width: 520px;
+      font-weight: 300;
+      line-height: 1.75;
+      margin-bottom: 2.5rem;
+      opacity: 0;
+      transform: translateY(30px);
+      animation: fadeUp 0.8s 0.7s forwards;
+    }
+
+    .hero-buttons {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+      opacity: 0;
+      transform: translateY(30px);
+      animation: fadeUp 0.8s 0.9s forwards;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.85rem 2rem;
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      text-decoration: none;
+      transition: all var(--transition);
+      cursor: pointer;
+      border: none;
+      font-family: inherit;
+    }
+
+    .btn-primary {
+      background: var(--red);
+      color: white;
+    }
+
+    .btn-primary:hover {
+      background: var(--red-light);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 30px rgba(204,0,0,0.4);
+    }
+
+    .btn-secondary {
+      background: transparent;
+      color: white;
+      border: 1px solid rgba(255,255,255,0.4);
+    }
+
+    .btn-secondary:hover {
+      background: rgba(255,255,255,0.1);
+      border-color: white;
+      transform: translateY(-2px);
+    }
+
+    .btn-outline-dark {
+      background: transparent;
+      color: var(--dark);
+      border: 1px solid var(--border);
+    }
+
+    .btn-outline-dark:hover {
+      border-color: var(--dark);
+      transform: translateY(-2px);
+    }
+
+    .hero-scroll {
+      position: absolute;
+      bottom: 2.5rem;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.5rem;
+      color: rgba(255,255,255,0.5);
+      font-size: 0.7rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      opacity: 0;
+      animation: fadeIn 1s 1.4s forwards;
+    }
+
+    .scroll-line {
+      width: 1px;
+      height: 40px;
+      background: linear-gradient(to bottom, transparent, rgba(255,255,255,0.5));
+      animation: scrollPulse 2s infinite;
+    }
+
+    .hero-stats {
+      position: absolute;
+      bottom: 3rem;
+      right: 2rem;
+      display: flex;
+      gap: 2.5rem;
+      opacity: 0;
+      animation: fadeIn 1s 1.2s forwards;
+    }
+
+    .hero-stat { text-align: right; }
+
+    .hero-stat strong {
+      display: block;
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 2.2rem;
+      color: white;
+      line-height: 1;
+    }
+
+    .hero-stat span {
+      font-size: 0.7rem;
+      color: rgba(255,255,255,0.55);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    /* ─── SECTION COMMON ─── */
+    section { padding: 6rem 2rem; }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .section-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--red);
+      margin-bottom: 1rem;
+    }
+
+    .section-label::before {
+      content: '';
+      width: 28px;
+      height: 1px;
+      background: var(--red);
+    }
+
+    .section-title {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(2.5rem, 5vw, 4rem);
+      line-height: 1;
+      letter-spacing: 0.03em;
+      color: var(--dark);
+      margin-bottom: 1.5rem;
+    }
+
+    .section-desc {
+      color: var(--muted);
+      font-size: 1rem;
+      max-width: 560px;
+      line-height: 1.8;
+    }
+
+    /* ─── REVEAL ANIMATION ─── */
+    .reveal {
+      opacity: 0;
+      transform: translateY(32px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ─── SERVICES ─── */
+    #services { background: var(--bg); }
+
+    .services-header {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      margin-bottom: 3.5rem;
+      gap: 2rem;
+      flex-wrap: wrap;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .service-card {
+      background: var(--bg-alt);
+      border: 1px solid var(--border-light);
+      padding: 2.5rem;
+      position: relative;
+      overflow: hidden;
+      cursor: default;
+      transition: box-shadow var(--transition), transform var(--transition), border-color var(--transition);
+    }
+
+    .service-card::before {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      height: 2px;
+      background: var(--red);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform var(--transition);
+    }
+
+    .service-card:hover {
+      box-shadow: var(--card-shadow-hover);
+      transform: translateY(-4px);
+      border-color: var(--border);
+    }
+    .service-card:hover::before { transform: scaleX(1); }
+
+    .service-icon {
+      width: 48px;
+      height: 48px;
+      margin-bottom: 1.5rem;
+      color: var(--red);
+    }
+
+    .service-card h3 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--dark);
+      margin-bottom: 0.75rem;
+      letter-spacing: 0.02em;
+    }
+
+    .service-card p {
+      color: var(--muted);
+      font-size: 0.9rem;
+      line-height: 1.7;
+    }
+
+    .service-number {
+      position: absolute;
+      top: 1.5rem;
+      right: 1.5rem;
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 3rem;
+      color: rgba(0,0,0,0.05);
+      line-height: 1;
+      pointer-events: none;
+    }
+
+    /* ─── ABOUT ─── */
+    #about { background: var(--bg-alt); }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 5rem;
+      align-items: center;
+    }
+
+    .about-image { position: relative; }
+
+    .about-image img {
+      width: 100%;
+      aspect-ratio: 4/5;
+      object-fit: cover;
+      display: block;
+    }
+
+    .about-image-accent {
+      position: absolute;
+      top: -16px;
+      left: -16px;
+      right: 16px;
+      bottom: 16px;
+      border: 1px solid var(--red);
+      pointer-events: none;
+      z-index: -1;
+    }
+
+    .about-badge {
+      position: absolute;
+      bottom: -1.5rem;
+      right: -1.5rem;
+      background: var(--red);
+      color: white;
+      padding: 1.5rem;
+      text-align: center;
+    }
+
+    .about-badge strong {
+      display: block;
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 2.8rem;
+      line-height: 1;
+    }
+
+    .about-badge span {
+      font-size: 0.68rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      opacity: 0.9;
+    }
+
+    .about-body {
+      color: var(--muted);
+      line-height: 1.9;
+      margin-bottom: 1.5rem;
+      font-size: 0.95rem;
+    }
+
+    .about-pillars {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+      margin-top: 2rem;
+    }
+
+    .pillar {
+      padding: 1.2rem;
+      background: var(--bg);
+      border: 1px solid var(--border-light);
+      transition: border-color var(--transition), box-shadow var(--transition);
+    }
+
+    .pillar:hover {
+      border-color: var(--red);
+      box-shadow: 0 4px 16px rgba(204,0,0,0.08);
+    }
+
+    .pillar-icon {
+      width: 20px;
+      height: 20px;
+      color: var(--red);
+      margin-bottom: 0.6rem;
+    }
+
+    .pillar h4 {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--dark);
+      margin-bottom: 0.2rem;
+    }
+
+    .pillar p {
+      font-size: 0.78rem;
+      color: var(--faint);
+      line-height: 1.5;
+    }
+
+    /* ─── PROJECTS ─── */
+    #projects { background: var(--bg); }
+
+    .projects-header {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      margin-bottom: 3rem;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+    }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap: 8px;
+    }
+
+    .project-card {
+      position: relative;
+      overflow: hidden;
+      cursor: pointer;
+      display: block;
+      text-decoration: none;
+    }
+
+    .project-card:nth-child(1) { grid-column: span 7; }
+    .project-card:nth-child(2) { grid-column: span 5; }
+    .project-card:nth-child(3) { grid-column: span 4; }
+    .project-card:nth-child(4) { grid-column: span 4; }
+    .project-card:nth-child(5) { grid-column: span 4; }
+
+    .project-img {
+      width: 100%;
+      display: block;
+      transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .project-card:nth-child(1) .project-img { aspect-ratio: 16/9; }
+    .project-card:nth-child(2) .project-img { aspect-ratio: 4/3; }
+    .project-card:nth-child(3) .project-img,
+    .project-card:nth-child(4) .project-img,
+    .project-card:nth-child(5) .project-img { aspect-ratio: 5/4; }
+
+    .project-card:hover .project-img { transform: scale(1.06); }
+
+    .project-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(0,0,0,0.75) 0%, transparent 55%);
+      opacity: 0;
+      transition: opacity var(--transition);
+      display: flex;
+      align-items: flex-end;
+      padding: 1.5rem;
+    }
+
+    .project-card:hover .project-overlay { opacity: 1; }
+
+    .project-info h3 {
+      font-size: 1rem;
+      font-weight: 700;
+      color: white;
+      margin-bottom: 0.25rem;
+    }
+
+    .project-info span {
+      font-size: 0.75rem;
+      color: rgba(255,200,200,0.9);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    /* ─── TESTIMONIALS ─── */
+    #testimonials {
+      background: var(--bg-warm);
+      overflow: hidden;
+    }
+
+    .testimonials-header {
+      text-align: center;
+      margin-bottom: 4rem;
+    }
+
+    .testimonials-header .section-label { justify-content: center; }
+    .testimonials-header .section-label::before { display: none; }
+    .testimonials-header .section-label::after {
+      content: '';
+      width: 28px;
+      height: 1px;
+      background: var(--red);
+    }
+
+    .testimonials-track {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+    }
+
+    .testimonial-card {
+      background: var(--bg);
+      border: 1px solid var(--border-light);
+      padding: 2.5rem;
+      position: relative;
+      transition: box-shadow var(--transition), transform var(--transition);
+    }
+
+    .testimonial-card:hover {
+      box-shadow: var(--card-shadow-hover);
+      transform: translateY(-4px);
+    }
+
+    .stars {
+      display: flex;
+      gap: 3px;
+      margin-bottom: 1.5rem;
+    }
+
+    .star {
+      width: 14px;
+      height: 14px;
+      background: var(--red);
+      clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
+    }
+
+    .testimonial-quote {
+      font-size: 0.95rem;
+      line-height: 1.85;
+      color: var(--text);
+      margin-bottom: 2rem;
+      font-style: italic;
+      position: relative;
+    }
+
+    .testimonial-quote::before {
+      content: '\201C';
+      font-size: 4rem;
+      color: var(--red);
+      opacity: 0.15;
+      position: absolute;
+      top: -1rem;
+      left: -0.5rem;
+      font-family: Georgia, serif;
+      line-height: 1;
+    }
+
+    .testimonial-author {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .author-avatar {
+      width: 42px;
+      height: 42px;
+      background: var(--red);
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 0.9rem;
+      flex-shrink: 0;
+    }
+
+    .author-info strong {
+      display: block;
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--dark);
+    }
+
+    .author-info span {
+      font-size: 0.75rem;
+      color: var(--faint);
+    }
+
+    /* ─── WHY US STRIP ─── */
+    #why-us {
+      background: var(--red);
+      padding: 3.5rem 2rem;
+    }
+
+    .why-us-grid {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 4rem;
+      flex-wrap: wrap;
+    }
+
+    .why-us-item {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .why-us-icon {
+      width: 40px;
+      height: 40px;
+      color: rgba(255,255,255,0.85);
+      flex-shrink: 0;
+    }
+
+    .why-us-item strong {
+      display: block;
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: white;
+      letter-spacing: 0.03em;
+    }
+
+    .why-us-item span {
+      font-size: 0.78rem;
+      color: rgba(255,255,255,0.75);
+    }
+
+    .why-divider {
+      width: 1px;
+      height: 48px;
+      background: rgba(255,255,255,0.25);
+    }
+
+    /* ─── CONTACT ─── */
+    #contact { background: var(--bg-alt); }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2rem;
+      max-width: 860px;
+      margin: 0 auto;
+    }
+
+    .contact-detail {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 1rem;
+      padding: 2.5rem 2rem;
+      background: var(--bg);
+      border: 1px solid var(--border-light);
+      box-shadow: var(--card-shadow);
+    }
+
+    .detail-icon {
+      width: 52px;
+      height: 52px;
+      background: rgba(204,0,0,0.08);
+      border: 1px solid rgba(204,0,0,0.2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      color: var(--red);
+    }
+
+    .detail-icon svg { width: 22px; height: 22px; }
+
+    .detail-text strong {
+      display: block;
+      font-size: 0.78rem;
+      color: var(--faint);
+      margin-bottom: 0.2rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .detail-text a, .detail-text p {
+      font-size: 0.95rem;
+      color: var(--dark);
+      text-decoration: none;
+      line-height: 1.6;
+    }
+
+    .detail-text a:hover { color: var(--red); }
+
+
+    /* ─── FOOTER ─── */
+    footer {
+      background: var(--dark);
+      padding: 3rem 2rem 2rem;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr 1fr;
+      gap: 3rem;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding-bottom: 2.5rem;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+      margin-bottom: 2rem;
+    }
+
+    .footer-brand p {
+      color: rgba(255,255,255,0.4);
+      font-size: 0.85rem;
+      line-height: 1.7;
+      margin-top: 1rem;
+      max-width: 280px;
+    }
+
+    .footer-col h4 {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.6);
+      margin-bottom: 1.2rem;
+    }
+
+    .footer-col ul { list-style: none; }
+    .footer-col ul li { margin-bottom: 0.6rem; }
+
+    .footer-col ul a {
+      text-decoration: none;
+      color: rgba(255,255,255,0.38);
+      font-size: 0.85rem;
+      transition: color var(--transition);
+    }
+
+    .footer-col ul a:hover { color: white; }
+
+    .footer-bottom {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .footer-bottom p {
+      color: rgba(255,255,255,0.28);
+      font-size: 0.78rem;
+    }
+
+    .footer-social { display: flex; gap: 1rem; }
+
+    .social-link {
+      width: 34px;
+      height: 34px;
+      border: 1px solid rgba(255,255,255,0.15);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: rgba(255,255,255,0.4);
+      text-decoration: none;
+      transition: all var(--transition);
+    }
+
+    .social-link:hover {
+      border-color: var(--red);
+      color: white;
+      background: var(--red);
+    }
+
+    .social-link svg { width: 15px; height: 15px; }
+
+    /* ─── AREAS COVERED ─── */
+    #areas { background: var(--bg); }
+
+    .areas-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 5rem;
+      align-items: center;
+    }
+
+    .areas-map {
+      position: relative;
+    }
+
+    .areas-map img {
+      width: 100%;
+      display: block;
+      filter: drop-shadow(0 8px 32px rgba(0,0,0,0.1));
+    }
+
+    .areas-towns {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-top: 2rem;
+    }
+
+    .town-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.4rem 0.9rem;
+      background: var(--bg-alt);
+      border: 1px solid var(--border-light);
+      font-size: 0.8rem;
+      color: var(--text);
+      font-weight: 500;
+      transition: border-color var(--transition), color var(--transition);
+    }
+
+    .town-tag::before {
+      content: '';
+      width: 5px;
+      height: 5px;
+      background: var(--red);
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    .town-tag:hover {
+      border-color: var(--red);
+      color: var(--red);
+    }
+
+    .areas-radius {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      margin-top: 2.5rem;
+      padding: 1.25rem 1.5rem;
+      background: var(--bg-alt);
+      border-left: 3px solid var(--red);
+    }
+
+    .areas-radius svg {
+      width: 24px;
+      height: 24px;
+      color: var(--red);
+      flex-shrink: 0;
+    }
+
+    .areas-radius p {
+      font-size: 0.88rem;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    .areas-radius strong { color: var(--dark); }
+
+    @media (max-width: 1024px) {
+      .areas-grid { grid-template-columns: 1fr; gap: 3rem; }
+      .areas-map { max-width: 500px; }
+    }
+
+    /* ─── KEYFRAMES ─── */
+    @keyframes fadeUp {
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeIn {
+      to { opacity: 1; }
+    }
+
+    @keyframes scrollPulse {
+      0%, 100% { opacity: 0.3; }
+      50% { opacity: 1; }
+    }
+
+    /* ─── RESPONSIVE ─── */
+    @media (max-width: 1024px) {
+      .about-grid { grid-template-columns: 1fr; gap: 3rem; }
+      .about-image { max-width: 480px; }
+      .contact-grid { grid-template-columns: 1fr; gap: 1.5rem; }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+      .hero-stats { display: none; }
+    }
+
+    @media (max-width: 768px) {
+      .nav-links { display: none; }
+      .hamburger { display: flex; }
+      section { padding: 4rem 1.25rem; }
+      .projects-grid { grid-template-columns: 1fr 1fr; }
+      .project-card { grid-column: span 1 !important; }
+      .project-card:nth-child(1) { grid-column: span 2 !important; }
+      .testimonials-track { grid-template-columns: 1fr; }
+      .why-us-grid { gap: 2rem; }
+      .why-divider { display: none; }
+      .footer-grid { grid-template-columns: 1fr; gap: 2rem; }
+    }
+
+    @media (max-width: 480px) {
+      .hero-title { font-size: 3rem; }
+      .projects-grid { grid-template-columns: 1fr; }
+      .project-card { grid-column: span 1 !important; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ─── NAVIGATION ─── -->
+  <nav id="navbar">
+    <a href="#hero" class="nav-logo">
+      <img src="images/logo-red.png" alt="Frost Construction" style="height:38px;width:auto;">
+    </a>
+    <ul class="nav-links">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#testimonials">Reviews</a></li>
+      <li><a href="#areas">Areas</a></li>
+      <li><a href="#contact" class="nav-cta">Get a Quote</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#services" onclick="toggleMenu()">Services</a>
+    <a href="#about" onclick="toggleMenu()">About</a>
+    <a href="#projects" onclick="toggleMenu()">Projects</a>
+    <a href="#testimonials" onclick="toggleMenu()">Reviews</a>
+    <a href="#contact" onclick="toggleMenu()">Contact</a>
+  </div>
+
+  <!-- ─── HERO ─── -->
+  <section id="hero">
+    <div class="hero-bg" id="heroBg"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="hero-tag">Est. 2016 · Berkshire</div>
+      <h1 class="hero-title">Your home,<br><em>beautifully built.</em></h1>
+      <p class="hero-sub">Premium extensions, renovations and driveways delivered by a dedicated in-house team. No subcontractors. No compromises.</p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn btn-primary">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          View Our Work
+        </a>
+        <a href="#contact" class="btn btn-secondary">Get a Free Quote</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <div class="scroll-line"></div>
+      Scroll
+    </div>
+    <div class="hero-stats">
+      <div class="hero-stat">
+        <strong>9+</strong>
+        <span>Years Trading</span>
+      </div>
+      <div class="hero-stat">
+        <strong>100%</strong>
+        <span>In-House Team</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── SERVICES ─── -->
+  <section id="services">
+    <div class="container">
+      <div class="services-header reveal">
+        <div>
+          <div class="section-label">What We Do</div>
+          <h2 class="section-title">Our Services</h2>
+        </div>
+        <p class="section-desc" style="max-width:380px;">From single-room extensions to full home renovations — every job is handled by our permanent, skilled team.</p>
+      </div>
+      <div class="services-grid reveal">
+        <div class="service-card">
+          <div class="service-number">01</div>
+          <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/>
+            <polyline points="9 22 9 12 15 12 15 22"/>
+            <line x1="3" y1="9" x2="21" y2="9"/>
+          </svg>
+          <h3>New Builds</h3>
+          <p>From groundworks to handover, we manage the full construction of new homes — built to the highest standard by our permanent in-house team.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-number">02</div>
+          <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/>
+            <polyline points="9 22 9 12 15 12 15 22"/>
+            <rect x="15" y="3" width="7" height="10" rx="0.5"/>
+          </svg>
+          <h3>Extensions</h3>
+          <p>Kitchen, family room, side-return or wrap-around — we design and build extensions that feel like they've always been part of your home.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-number">03</div>
+          <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M3 17l9-14 9 14H3z"/>
+            <path d="M9 17v-4h6v4"/>
+            <line x1="3" y1="17" x2="21" y2="17"/>
+          </svg>
+          <h3>Loft Conversions</h3>
+          <p>Unlock the space above you. We convert lofts into beautiful, light-filled rooms — bedrooms, offices, or playrooms — with minimal disruption.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-number">04</div>
+          <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <rect x="2" y="3" width="20" height="18" rx="1"/>
+            <path d="M2 9h20"/>
+            <path d="M9 21V9"/>
+          </svg>
+          <h3>Renovations</h3>
+          <p>Full or partial renovations delivered with care and precision. We breathe new life into existing spaces, whatever the scale of the project.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── ABOUT ─── -->
+  <section id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image reveal">
+          <img
+            src="images/about.jpg"
+            alt="Frost Construction project"
+            loading="lazy"
+          >
+          <div class="about-image-accent"></div>
+          <div class="about-badge">
+            <strong>2016</strong>
+            <span>Founded</span>
+          </div>
+        </div>
+        <div class="about-content reveal">
+          <div class="section-label">Our Story</div>
+          <h2 class="section-title">Who We Are</h2>
+          <p class="about-body">Frost Construction was established in 2016 by Gavin Frost with a single goal: to do things differently. Having experienced first-hand the frustrations homeowners face with unreliable builders, Gavin built a company centred on trust, quality, and accountability.</p>
+          <p class="about-body">Rather than relying on a revolving door of subcontractors, every project is delivered by our permanent, skilled team. This means consistent quality, clear communication, and a dedicated site manager on every job.</p>
+          <p class="about-body">We're selective about the projects we take on — because delivering on time and to budget isn't just a promise, it's our standard.</p>
+          <div class="about-pillars">
+            <div class="pillar">
+              <svg class="pillar-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/>
+                <circle cx="9" cy="7" r="4"/>
+                <path d="M23 21v-2a4 4 0 00-3-3.87"/>
+                <path d="M16 3.13a4 4 0 010 7.75"/>
+              </svg>
+              <h4>In-House Team</h4>
+              <p>No subcontractors — ever.</p>
+            </div>
+            <div class="pillar">
+              <svg class="pillar-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+              </svg>
+              <h4>Site Manager</h4>
+              <p>Dedicated PM on every project.</p>
+            </div>
+            <div class="pillar">
+              <svg class="pillar-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10"/>
+                <polyline points="12 6 12 12 16 14"/>
+              </svg>
+              <h4>On Time</h4>
+              <p>Selective intake means we deliver.</p>
+            </div>
+            <div class="pillar">
+              <svg class="pillar-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="20 6 9 17 4 12"/>
+              </svg>
+              <h4>Clean Finish</h4>
+              <p>Site kept clean throughout.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── PROJECTS ─── -->
+  <section id="projects">
+    <div class="container">
+      <div class="projects-header reveal">
+        <div>
+          <div class="section-label">Portfolio</div>
+          <h2 class="section-title">Recent Work</h2>
+        </div>
+        <a href="projects.html" class="btn btn-outline-dark" style="font-size:0.78rem;">View All Projects →</a>
+      </div>
+      <div class="projects-grid reveal">
+        <a href="project-maidenhead-garage.html" class="project-card">
+          <img class="project-img" src="images/maidenhead-garage-1.jpg" alt="Garage Conversion – Maidenhead" loading="lazy">
+          <div class="project-overlay">
+            <div class="project-info">
+              <h3>Garage Conversion & Driveway</h3>
+              <span>Maidenhead, Berkshire</span>
+            </div>
+          </div>
+        </a>
+        <a href="project-caversham.html" class="project-card">
+          <img class="project-img" src="images/caversham-1.jpg" alt="Two Storey Extension – Caversham" loading="lazy">
+          <div class="project-overlay">
+            <div class="project-info">
+              <h3>Two Storey Extension</h3>
+              <span>Caversham, Reading</span>
+            </div>
+          </div>
+        </a>
+        <a href="project-cookham.html" class="project-card">
+          <img class="project-img" src="images/cookham-1.jpg" alt="Whole House Restoration – Cookham" loading="lazy">
+          <div class="project-overlay">
+            <div class="project-info">
+              <h3>Whole House Restoration</h3>
+              <span>Cookham, Berkshire</span>
+            </div>
+          </div>
+        </a>
+        <a href="project-marlow.html" class="project-card">
+          <img class="project-img" src="images/marlow-1.jpg" alt="Two Storey Extension – Marlow" loading="lazy">
+          <div class="project-overlay">
+            <div class="project-info">
+              <h3>Two Storey Extension</h3>
+              <span>Marlow, Buckinghamshire</span>
+            </div>
+          </div>
+        </a>
+        <a href="project-fifield.html" class="project-card">
+          <img class="project-img" src="images/fifield-1.jpg" alt="Kitchen & Family Room Extension – Fifield" loading="lazy">
+          <div class="project-overlay">
+            <div class="project-info">
+              <h3>Kitchen & Family Room Extension</h3>
+              <span>Fifield, Berkshire</span>
+            </div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── TESTIMONIALS ─── -->
+  <section id="testimonials">
+    <div class="container">
+      <div class="testimonials-header reveal">
+        <div class="section-label">Client Reviews</div>
+        <h2 class="section-title">What Our Customers Say</h2>
+      </div>
+      <div class="testimonials-track reveal">
+        <div class="testimonial-card">
+          <div class="stars">
+            <div class="star"></div><div class="star"></div><div class="star"></div>
+            <div class="star"></div><div class="star"></div>
+          </div>
+          <p class="testimonial-quote">From the moment we met Gavin he was polite and professional. The quality of our extension and the time to deliver speak for themselves. We couldn't be happier with the result.</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">AG</div>
+            <div class="author-info">
+              <strong>Adam & Gemma</strong>
+              <span>Fifield, Berkshire</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">
+            <div class="star"></div><div class="star"></div><div class="star"></div>
+            <div class="star"></div><div class="star"></div>
+          </div>
+          <p class="testimonial-quote">The team was always very polite, friendly, and accommodating to our needs as a family. Nothing was ever too much trouble and they worked around our schedule brilliantly.</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">PV</div>
+            <div class="author-info">
+              <strong>Pete & Vicki</strong>
+              <span>Maidenhead, Berkshire</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">
+            <div class="star"></div><div class="star"></div><div class="star"></div>
+            <div class="star"></div><div class="star"></div>
+          </div>
+          <p class="testimonial-quote">No mess and a perfect finish. Lovely coming home each night to a clean house — something we never expected during a building project. A genuinely exceptional company.</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">LS</div>
+            <div class="author-info">
+              <strong>Louise & Sergi</strong>
+              <span>Marlow, Berkshire</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── WHY US STRIP ─── -->
+  <section id="why-us">
+    <div class="container">
+      <div class="why-us-grid">
+        <div class="why-us-item">
+          <svg class="why-us-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+          </svg>
+          <div>
+            <strong>Fully Insured</strong>
+            <span>Complete peace of mind</span>
+          </div>
+        </div>
+        <div class="why-divider"></div>
+        <div class="why-us-item">
+          <svg class="why-us-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <rect x="2" y="7" width="20" height="14" rx="2"/>
+            <path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2"/>
+          </svg>
+          <div>
+            <strong>No Subcontractors</strong>
+            <span>Own team, every project</span>
+          </div>
+        </div>
+        <div class="why-divider"></div>
+        <div class="why-us-item">
+          <svg class="why-us-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M9 11l3 3L22 4"/>
+            <path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/>
+          </svg>
+          <div>
+            <strong>Fixed-Price Quotes</strong>
+            <span>No hidden surprises</span>
+          </div>
+        </div>
+        <div class="why-divider"></div>
+        <div class="why-us-item">
+          <svg class="why-us-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <circle cx="12" cy="12" r="10"/>
+            <polyline points="12 6 12 12 16 14"/>
+          </svg>
+          <div>
+            <strong>On-Time Delivery</strong>
+            <span>Selective intake guarantee</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── AREAS COVERED ─── -->
+  <section id="areas">
+    <div class="container">
+      <div class="areas-grid">
+        <div class="reveal">
+          <div class="section-label">Coverage</div>
+          <h2 class="section-title">Areas We Cover</h2>
+          <p class="section-desc">Based in Wargrave, Berkshire, we work across the Thames Valley and surrounding counties — bringing the same high standards to every project, wherever it is.</p>
+
+          <div class="areas-towns">
+            <span class="town-tag">Wargrave</span>
+            <span class="town-tag">Maidenhead</span>
+            <span class="town-tag">Marlow</span>
+            <span class="town-tag">Reading</span>
+            <span class="town-tag">Windsor</span>
+            <span class="town-tag">Henley-on-Thames</span>
+            <span class="town-tag">Twyford</span>
+            <span class="town-tag">Cookham</span>
+            <span class="town-tag">Wokingham</span>
+            <span class="town-tag">Bracknell</span>
+            <span class="town-tag">Sonning</span>
+            <span class="town-tag">Hurley</span>
+            <span class="town-tag">Fifield</span>
+            <span class="town-tag">Shiplake</span>
+          </div>
+
+          <div class="areas-radius">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <circle cx="12" cy="12" r="10"/>
+              <path d="M12 8v4l3 3"/>
+            </svg>
+            <p><strong>Typically within 20 miles of Wargrave.</strong> Not sure if we cover your area? Give us a call — we're happy to discuss your project.</p>
+          </div>
+        </div>
+
+        <div class="areas-map reveal">
+          <img
+            src="images/areas-map.png"
+            alt="Frost Construction areas covered map"
+            loading="lazy"
+          >
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── CONTACT ─── -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-header reveal" style="text-align:center; margin-bottom: 3.5rem;">
+        <div class="section-label">Get In Touch</div>
+        <h2 class="section-title">Start Your<br>Project Today</h2>
+        <p class="section-desc" style="max-width:520px; margin: 0 auto;">Ready to transform your home? Call or email us for a free, no-obligation quote. We're available Monday to Friday, 8am–6pm.</p>
+      </div>
+      <div class="contact-grid reveal">
+        <div class="contact-detail">
+          <div class="detail-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.63A2 2 0 012 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/>
+            </svg>
+          </div>
+          <div class="detail-text">
+            <strong>Phone</strong>
+            <a href="tel:07480303867">07480 303867</a>
+            <a href="tel:01183941965" style="font-size:0.85rem; color: var(--muted); display:block; margin-top:0.25rem;">0118 394 1965</a>
+            <p style="font-size:0.78rem; color: var(--faint); margin-top:0.4rem;">Mon–Fri, 8:00–18:00</p>
+          </div>
+        </div>
+
+        <div class="contact-detail">
+          <div class="detail-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+              <polyline points="22,6 12,13 2,6"/>
+            </svg>
+          </div>
+          <div class="detail-text">
+            <strong>Email</strong>
+            <a href="mailto:admin@frostconstruction.co.uk">admin@frostconstruction.co.uk</a>
+          </div>
+        </div>
+
+        <div class="contact-detail">
+          <div class="detail-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/>
+              <circle cx="12" cy="10" r="3"/>
+            </svg>
+          </div>
+          <div class="detail-text">
+            <strong>Office</strong>
+            <p>66A High Street, Wargrave<br>Berkshire, RG10 8BY</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── FOOTER ─── -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#hero" class="nav-logo" style="text-decoration:none; display:flex; align-items:center; width:fit-content;">
+          <img src="images/logo-red.png" alt="Frost Construction" style="height:34px;width:auto;">
+        </a>
+        <p>Premium building services across Berkshire. Est. 2016 by Gavin Frost. Reg. company: St John Frost Group Ltd · 10493831.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">New Builds</a></li>
+          <li><a href="#services">Extensions</a></li>
+          <li><a href="#services">Loft Conversions</a></li>
+          <li><a href="#services">Renovations</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#testimonials">Reviews</a></li>
+          <li><a href="#contact">Careers</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:07480303867">07480 303867</a></li>
+          <li><a href="mailto:admin@frostconstruction.co.uk">admin@frostconstruction.co.uk</a></li>
+          <li><a href="#">Wargrave, Berkshire</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom" style="max-width:1200px; margin: 0 auto;">
+      <div>
+        <p>© 2025 St John Frost Group Ltd · All rights reserved</p>
+        <p style="margin-top:0.35rem;">Back-office &amp; client tools by <a href="https://agentrify.com" target="_blank" rel="noopener" style="color:rgba(255,255,255,0.45); text-decoration:underline; text-underline-offset:3px; transition: color 0.3s;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='rgba(255,255,255,0.45)'">Agentrify</a> · UK AI automation</p>
+      </div>
+      <div class="footer-social">
+        <a href="https://www.facebook.com/profile.php?id=100092532704056" class="social-link" aria-label="Facebook" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/>
+          </svg>
+        </a>
+        <a href="https://www.instagram.com/gavinfrostconstruction/" class="social-link" aria-label="Instagram" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+            <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Nav scroll effect + logo swap
+    const navbar = document.getElementById('navbar');
+    const navLogo = document.querySelector('.nav-logo img');
+    const RED_LOGO = 'images/logo-red.png';
+    const BLACK_LOGO = 'images/logo-black.png';
+    window.addEventListener('scroll', () => {
+      const scrolled = window.scrollY > 60;
+      navbar.classList.toggle('scrolled', scrolled);
+      if (navLogo) navLogo.src = scrolled ? BLACK_LOGO : RED_LOGO;
+    }, { passive: true });
+
+    // Mobile menu
+    function toggleMenu() {
+      document.getElementById('hamburger').classList.toggle('open');
+      document.getElementById('mobileMenu').classList.toggle('open');
+      document.body.style.overflow =
+        document.getElementById('mobileMenu').classList.contains('open') ? 'hidden' : '';
+    }
+
+    // Hero image ken-burns
+    window.addEventListener('load', () => {
+      const bg = document.getElementById('heroBg');
+      bg.style.backgroundImage = "url('images/hero.jpg')";
+      setTimeout(() => bg.classList.add('loaded'), 100);
+    });
+
+    // Scroll reveal
+    const revealEls = document.querySelectorAll('.reveal');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry, i) => {
+        if (entry.isIntersecting) {
+          setTimeout(() => entry.target.classList.add('visible'), i * 80);
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    revealEls.forEach(el => observer.observe(el));
+
+
+    // Smooth anchor scroll accounting for fixed nav
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', e => {
+        const target = document.querySelector(a.getAttribute('href'));
+        if (!target) return;
+        e.preventDefault();
+        const offset = navbar.offsetHeight + 16;
+        window.scrollTo({ top: target.offsetTop - offset, behavior: 'smooth' });
+      });
+    });
+  </script>
+</body>
+</html>
